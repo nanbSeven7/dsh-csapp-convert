@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "C ⇄ assembly (Computer Systems)",
+    "description": "Exam review assistant: turns C code into textbook-style x86-64 AT&T assembly (gcc -Og, System V calling convention) or translates AT&T assembly back into equivalent C. Variables map a→%eax, b→%ebx, c→%ecx, d→%edx by default, only the core logic snippet is shown (no stack frame, push/pop or prologue scaffolding), and if-snippets come with a branch-free cmov alternative. Every instruction is explained, plus exam tips on cmp operand order, inc/dec leaving CF untouched, lea not touching memory and more. Open “C ⇄ 汇编复习” in the left sidebar, or the “C ⇄ asm” view at the top of a session, to type code, pick an example and read the result; the assistant can also call the csapp_convert tool. C → assembly needs a local GNU gcc (MSYS2 / MinGW-w64); assembly → C needs no external tool.",
+    "detail": "docs/DETAIL.md"
+  }
+}

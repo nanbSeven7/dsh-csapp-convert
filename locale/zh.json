@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "C ⇄ 汇编复习（计算机系统基础）",
+    "description": "期末复习助手：把 C 代码转换为课本风格的 x86-64 AT&T 汇编（gcc -Og，System V 调用约定），或把 AT&T 汇编还原为等价 C 代码。变量默认映射 a→%eax、b→%ebx、c→%ecx、d→%edx，只给核心逻辑片段（不显示栈帧、push/pop 等脚手架），if 片段另附 cmov 无分支备选；每条指令有逐条讲解，并给出 cmp 顺序、inc/dec 不改 CF、lea 不访存等考点提示。从左侧栏的「C ⇄ 汇编复习」进入，或在会话顶部的「C ⇄ 汇编」视图里输入代码、选择示例并查看结果；也可以让助手调用 csapp_convert 工具代为转换。C→汇编需要本机有 GNU gcc（如 MSYS2 / MinGW-w64），汇编→C 不需要外部工具。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

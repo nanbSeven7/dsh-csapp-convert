@@ -1,0 +1,6 @@
+# Bundle patch for dsh-csapp-convert.
+# The Host half serves the conversion API and the csapp_convert tool; the
+# browser half is discovered through package.json's dsh.client declaration.
+- insert:
+    - id: csapp-convert
+      name: dsh-csapp-convert

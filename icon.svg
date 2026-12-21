@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- 计算机系统基础 C ⇄ 汇编：左边的 C 字形 + 右边三行“指令” -->
+  <path d="M17.32 23.35 A7.2 7.2 0 1 1 17.32 12.65" fill="none" stroke="#2f6fb3" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M22 12.4 H30.5" fill="none" stroke="#3b8a7a" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M25.2 18 H30.5" fill="none" stroke="#3b8a7a" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22 23.6 H28.4" fill="none" stroke="#3b8a7a" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22 18 H23.4" fill="none" stroke="#3b8a7a" stroke-width="3.2" stroke-linecap="round"/>
+</svg>
